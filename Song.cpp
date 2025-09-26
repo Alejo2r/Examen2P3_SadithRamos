@@ -14,3 +14,6 @@ void Song::mostrarDescripcion() {
 Song::~Song() {
 
 }
+string Song::getNombre() {
+	return this->nombre;
+}

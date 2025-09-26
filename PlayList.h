@@ -10,9 +10,9 @@ private:
 	vector<Song*> songs;
 public:
 	PlayList(string, vector<Song*>);
-	PlayList operator+ (Song*);
-	PlayList operator-- ();
-	PlayList operator-(Song*);
-	friend ofstream& operator<<(ostream& salida, PlayList& play);
+	void operator+ (Song*);
+	void operator-- ();
+	void operator-(Song*);
+	friend ostream& operator<<(ostream& salida, PlayList& catalogo);
 };
 

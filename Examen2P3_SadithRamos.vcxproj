@@ -123,7 +123,22 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Bachata.cpp" />
     <ClCompile Include="Examen2P3_SadithRamos.cpp" />
+    <ClCompile Include="PlayList.cpp" />
+    <ClCompile Include="Pop.cpp" />
+    <ClCompile Include="Salsa.cpp" />
+    <ClCompile Include="Song.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Examen2P3_SadithRamos.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Bachata.h" />
+    <ClInclude Include="PlayList.h" />
+    <ClInclude Include="Pop.h" />
+    <ClInclude Include="Salsa.h" />
+    <ClInclude Include="Song.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

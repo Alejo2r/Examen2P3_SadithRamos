@@ -1,19 +1,27 @@
-// Examen2P3_SadithRamos.cpp : Este archivo contiene la función "main". La ejecución del programa comienza y termina ahí.
-//
-
 #include <iostream>
+#include "PlayList.h"
+using namespace std;
 
+void menu() {
+	vector<Song*> canciones;
+	vector<PlayList*> catalogo;
+	int c, d;
+	do
+	{
+		cout << "Ejecicios\n" << "1. Spotify ++\n" << "2. Salir\n";
+		cin >> c;
+		if (c == 1)
+		{
+			do
+			{
+				cout << "Ejecicios\n" << "1. Crear PlayList\n" << "2. Crear Cancion\n" << "3. Guardar Playlist\n" << "4. Cargar PlayList\n" << "5. Eliminar PlayList\n" << "6. Agregar Cancion a PlayList\n" << "7. Eliminar Cancion de Playlist \n" << "8. Vaciar PlayList \n" << "9. Reproducir Playist\n" << "10. Ver PlayList\n" << "11. Ver todas las PlayList\n" << "12. Ver Canciones\n" << "13. Guardar Canciones\n" << "14. Cargar Canciones\n" << "15. Salir\n";
+				cin >> d;
+			} while (d != 15);
+		}
+	} while (c != 2);
+}
 int main()
 {
-    std::cout << "Hello World!\n";
+	menu();
 }
 
-// Ejecutar programa: Ctrl + F5 o menú Depurar > Iniciar sin depurar
-// Depurar programa: F5 o menú Depurar > Iniciar depuración
-
-// Sugerencias para primeros pasos: 1. Use la ventana del Explorador de soluciones para agregar y administrar archivos
-//   2. Use la ventana de Team Explorer para conectar con el control de código fuente
-//   3. Use la ventana de salida para ver la salida de compilación y otros mensajes
-//   4. Use la ventana Lista de errores para ver los errores
-//   5. Vaya a Proyecto > Agregar nuevo elemento para crear nuevos archivos de código, o a Proyecto > Agregar elemento existente para agregar archivos de código existentes al proyecto
-//   6. En el futuro, para volver a abrir este proyecto, vaya a Archivo > Abrir > Proyecto y seleccione el archivo .sln

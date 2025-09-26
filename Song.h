@@ -13,6 +13,6 @@ public:
 	Song(int, string, string, double,int);
 	virtual void mostrarDescripcion();
 	virtual ~Song();
-
+	string getNombre();
 };
 
