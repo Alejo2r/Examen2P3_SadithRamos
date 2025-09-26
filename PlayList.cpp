@@ -24,3 +24,7 @@ ostream& operator<<(ostream& salida, PlayList& play) {
 	}
 	return salida;
 }
+
+string PlayList::Nombre() {
+	return this->titulo;
+}

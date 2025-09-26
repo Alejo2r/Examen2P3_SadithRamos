@@ -14,5 +14,6 @@ public:
 	void operator-- ();
 	void operator-(Song*);
 	friend ostream& operator<<(ostream& salida, PlayList& catalogo);
+	string Nombre();
 };
 
