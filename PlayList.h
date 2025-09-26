@@ -15,5 +15,7 @@ public:
 	void operator-(Song*);
 	friend ostream& operator<<(ostream& salida, PlayList& catalogo);
 	string Nombre();
+	vector<Song*> GetCanciones();
+	void reproducir();
 };
 

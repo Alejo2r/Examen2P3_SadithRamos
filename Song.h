@@ -14,5 +14,10 @@ public:
 	virtual void mostrarDescripcion();
 	virtual ~Song();
 	string getNombre();
+	int getCodigo();
+	string getArtista();
+	double getura();
+	int getRep();
+	void operator++();
 };
 
